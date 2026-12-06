@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: CartoVox Discord
+    url: https://discord.gg/Y5aRPkk8g2
+    about: Questions, ideas and quick help from the community.
+  - name: Download CartoVox
+    url: https://cartovox.org/#download
+    about: The latest installers for Mac, Windows and Linux.
